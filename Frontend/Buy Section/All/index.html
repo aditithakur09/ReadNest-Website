@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy new as well as old books of any type at affordable price</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">ReadNest</div>
+
+            <div class="header-actions">
+                <div class="search-container">
+                    <input type="text" placeholder="Search books..." class="search-bar">
+                    <button class="search-button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <ul class="suggestions-list"></ul>
+                </div>
+                <!-- Future JS: Add search functionality here -->
+            </div>
+
+            <nav class="navbar">
+                <a href="/Home Page/index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="/Account-Page/index.html"><i class="fa-solid fa-user"></i>Account</a>
+                <a href="../Bag/index.html"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
+                <a href="../Wishlist/index.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+            </nav>
+
+        </div>
+
+        <div class="panel">
+            <a href="#" class="panel-link active">All</a>
+            <a href="../History/index.html" class="panel-link">History</a>
+            <a href="../Novels/index.html" class="panel-link">Novels</a>
+            <a href="../Art&Culture/index.html" class="panel-link">Art & Culture</a>
+            <a href="../Religion/index.html" class="panel-link">Religion & Philosophy</a>
+            <a href="../Health/index.html" class="panel-link">Health & Medicines</a>
+            <a href="../Education/index.html" class="panel-link">Education & References</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="books-release">
+            <div class="release">
+                <h1 class="section-title">Best Seller</h1>
+                <div class="release-box">
+                    <div class="books-photo">
+                        <div id="photo1" class="photo"></div>
+                        <button class="save-btn" data-id="20"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=20">The Psychology of Money-by Morgan Housel
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo2" class="photo"></div>
+                        <button class="save-btn" data-id="23"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=23">
+                                Atomic Habits: The life-changing million-by James Clear (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo3" class="photo"></div>
+                        <button class="save-btn" data-id="16"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=16">Life's Amazing Secret: How to Find Balance and
+                                Purpose in Your
+                                Life-by Gaur Gopal Das (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo4" class="photo"></div>
+                        <button class="save-btn" data-id="18"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=18">Karma: A Yogi's Guide to Crafting Your Destiny |
+                                Best in
+                                Self-Help and Spiritual Growth-by Sadhguru (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo5" class="photo"></div>
+                        <button class="save-btn" data-id="29"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=29">The girl he loved : or, Where love abides-by
+                                Adelaide
+                                Stirling</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo6" class="photo"></div>
+                        <button class="save-btn" data-id="33"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=33">Shrimad Bhagwat Geeta Yatharoop Hardcover-by A.C.
+                                Bhaktivendanta
+                                Swami Prabhupada (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo7" class="photo"></div>
+                        <button class="save-btn" data-id="36"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=36">Mahagatha: 100 Tales from the Puranas-by Satyarth
+                                Nayak
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo8" class="photo"></div>
+                        <button class="save-btn" data-id="64"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=64">1001 Ultimate Brain
+                                Booster Activity book|Enhance the Child Mind with Cognitive Excellence-by Team Pegasus
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo9" class="photo"></div>
+                        <button class="save-btn" data-id="43"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=43">Everyday Ayurveda: Simple Ayurvedic Daily Routine
+                                for Health-by
+                                Dr Bhaswati Bhattacharya (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo10" class="photo"></div>
+                        <button class="save-btn" data-id="60"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=60">Eynt Ace Math In One Big Fat Notebk-by Workman
+                                Publishing Company
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo11" class="photo"></div>
+                        <button class="save-btn" data-id="28"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=28">Alice’s Adventures in Wonderland-by Lewis
+                                Carroll(Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo12" class="photo"></div>
+                        <button class="save-btn" data-id="55"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="#">SAFALTA KE 24 ADHYAY (24 Chapters of Success)-by Sonu
+                                Sharma(Author)</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="release">
+                <h1 class="section-title">New Released</h1>
+                <div class="release-box">
+                    <div class="books-photo">
+                        <div id="phot1" class="photo"></div>
+                        <button class="save-btn" data-id="6"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=6">The Chola Tigers: Avengers of Somnath - A Historical
+                                Fiction-by
+                                Amish(Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot2" class="photo"></div>
+                        <button class="save-btn" data-id="10"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=10">Sapiens: THE MULTI-MILLION-by Yuval Noah
+                                Harari(Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot3" class="photo"></div>
+                        <button class="save-btn" data-id="26"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=26">
+                                Frankenstein-by Mary Shelley(Author)
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot4" class="photo"></div>
+                        <button class="save-btn" data-id="11"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=11">Legacy of Ancient Indian Art & Painting
+                                Hardcover-by Pooja
+                                Rastogi (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot5" class="photo"></div>
+                        <button class="save-btn" data-id="8"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=8">Why I Killed Gandhi? English - Mahatma Gandhi
+                                Assassination-by
+                                Nathuram Godse(Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot6" class="photo"></div>
+                        <button class="save-btn" data-id="27"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=27">Courage To Be Disliked, The: How to free yourself,
+                                change your
+                                life and achieve real happiness-by Ichiro Kishimi and Fumitake Koga</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot7" class="photo"></div>
+                        <button class="save-btn" data-id="32"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=32">Hanuman Chalisa: Premium Hardback pocket book,by
+                                Goswami Tulsidas
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot8" class="photo"></div>
+                        <button class="save-btn" data-id="54"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=54">Computer Networking, 8e Paperback-by Kurose
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot9" class="photo"></div>
+                        <button class="save-btn" data-id="47"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=47">Preparatory Manual of Preventive and Social
+                                Medicine 4th Edition
+                                2025-26</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot10" class="photo"></div>
+                        <button class="save-btn" data-id="13"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=13">Indian Art and Culture | Exclusive access to McGraw
+                                Hill edge
+                                online platform: 10 Supplementary topics-by Nitin Singhania (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot11" class="photo"></div>
+                        <button class="save-btn" data-id="7"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=7">RAW : A HISTORY OF INDIA'S COVERT OPERATIONS-by
+                                Yatish Yadav
+                                (Author)</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot12" class="photo"></div>
+                        <button class="save-btn" data-id="25"><i class="fa-regular fa-heart"></i></button>
+                        <p><a href="../Book-detail/index.html?id=25">You Become What You Think: Master Your Mind, Master
+                                Your Life-by
+                                Shubham Kumar Singh</a></p>
+                    </div>
+                </div>
+
+                <div class="release">
+                    <h1 class="section-title">Most Popular</h1>
+                    <div class="release-box">
+
+                        <div class="books-photo">
+                            <div id="image1" class="photo"></div>
+                            <button class="save-btn" data-id="34"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=34">The Holy Vedas: A Guide to the Philosophies of
+                                    Hinduism
+                                    Hardcover-by Rupa Publications India (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image2" class="photo"></div>
+                            <button class="save-btn" data-id="35"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=35">108 Stories from the Vedas, the Puranas and the
+                                    Upanishads
+                                    for Children-by Maple Press (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image3" class="photo"></div>
+                            <button class="save-btn" data-id="4"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=4">WOMEN WHO RULED INDIA-by Archana Garodia Gupta
+                                    (Author) </a>
+                            </p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image4" class="photo"></div>
+                            <button class="save-btn" data-id="5"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=5">Prithviraj Chauhan-by Tejpal Sinh Dharma
+                                    (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image5" class="photo"></div>
+                            <button class="save-btn" data-id="44"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=44">Comprehensive Textbook Of Community Health
+                                    Nursing For Bsc.
+                                    Nursing Students</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image6" class="photo"></div>
+                            <button class="save-btn" data-id="45"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=45">SOCIAL MEDICINE AND COMMUNITY HEALTH</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image7" class="photo"></div>
+                            <button class="save-btn" data-id="21"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=21">The Art of Spending Money: Simple Choices for a
+                                    Richer
+                                    Life-by Morgan Housel</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image8" class="photo"></div>
+                            <button class="save-btn" data-id="22"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=22">Dopamine Detox: A Short Guide to Remove
+                                    Distractions and Get
+                                    Your Brain to Do Hard ThingsDopamine Detox-by Thibaut Meurisse</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image9" class="photo"></div>
+                            <button class="save-btn" data-id="41"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=41">SHREE RAMCHARITRA MANAS PRAVACHAN PIYUSH
+                                    -"NAVHAN-PRAAYAN
+                                    KATHAKHYAN"-by ACHARYA BHAGWAAN SWAROOP VYAS JI (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image10" class="photo"></div>
+                            <button class="save-btn" data-id="9"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=9">India: 5,000 Years of History on the
+                                    Subcontinent-by
+                                    Professor
+                                    Audrey Truschke (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image11" class="photo"></div>
+                            <button class="save-btn" data-id="12"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=12">India that is Bharat: Coloniality,
+                                    Civilisation,
+                                    Constitution-by J Sai Deepak (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image12" class="photo"></div>
+                            <button class="save-btn" data-id="51"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=51">The Superhuman Code: Decoding Health with
+                                    Evolution, Common
+                                    Sense
+                                    and Modern Science</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="release">
+                    <h1 class="section-title">Famous Collection</h1>
+                    <div class="release-box">
+
+                        <div class="books-photo">
+                            <div id="image13" class="photo"></div>
+                            <button class="save-btn" data-id="55"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=55">Pearson Cryptography and Network Security
+                                    Principles and
+                                    Practice, 8th Edition - Pearson-by William Stallings (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image14" class="photo"></div>
+                            <button class="save-btn" data-id="56"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=56">The Theory Of Everything | Where science meets
+                                    wonder |
+                                    Understand the universe | Journey into the cosmos-by Stephen Hawking (Author)</a>
+                            </p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image15" class="photo"></div>
+                            <button class="save-btn" data-id="48"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=48">IAPSM'S TEXTBOOK ON NATIONAL HEALTH PROGRAMS
+                                    AND POLICIESOF
+                                    INDIA
+                                    IN A NUTSHELL</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image16" class="photo"></div>
+                            <button class="save-btn" data-id="49"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=49">The Little Book of Energy Medicine</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image17" class="photo"></div>
+                            <button class="save-btn" data-id="2"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=2">The Underrated Leader: A Short Biography on Dr.
+                                    B.R.
+                                    Ambedkar-by
+                                    DR. R.P. RAJ (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image18" class="photo"></div>
+                            <button class="save-btn" data-id="3"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=3">On Leaders And Icons: From Jinnah To Modi-by
+                                    Kuldip Nayar
+                                    (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image19" class="photo"></div>
+                            <button class="save-btn" data-id="19"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=19">Don't Believe Everything You Think-by Joseph
+                                    Nguyen</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image20" class="photo"></div>
+                            <button class="save-btn" data-id="14"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=14">PMF IAS Indian Art and Culture for UPSC, State
+                                    PCS and other
+                                    Competitive Exams-by Ajay Kumar C. M. (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image21" class="photo"></div>
+                            <button class="save-btn" data-id="15"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=15">Arihant Insight Rajasthan Art and Culture Book
+                                    | For RPSC,
+                                    RSMSSB and Other Rajasthan Exams-by Shivanya Gupta (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image22" class="photo"></div>
+                            <button class="save-btn" data-id="58"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=58">Interesting Facts for Curious Mind: 1572 Random
+                                    But
+                                    Mind-Blowing Facts-by Jordan Moore (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image23" class="photo"></div>
+                            <button class="save-btn" data-id="59"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=59">Relativity: The Special And The General Theory
+                                    by Albert
+                                    Einstein-by Albert Einstein (Author)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image24" class="photo"></div>
+                            <button class="save-btn" data-id="53"><i class="fa-regular fa-heart"></i></button>
+                            <p><a href="../Book-detail/index.html?id=53">Medical Health Clinic a Social Care Guide</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2 class="footer-logo">ReadNest</h2>
+                <p>Where stories find their home.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/Home Page/index.html">Home</a></li>
+                    <li><a href="/About-us/index.html">About</a></li>
+                    <li><a href="/Contact-us/index.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <p>Email: support@readnest.com</p>
+                <p>Phone: +91 99267 39831</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 ReadNest. All rights reserved.</p>
+        </div>
+        <script type="module" src="script.js"></script>
+    </footer>
+</body>
+
+</html>

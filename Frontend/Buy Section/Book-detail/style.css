@@ -1,0 +1,409 @@
+/* ===== BASE STYLE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f6f4f1;
+  color: #2f2f2f;
+  line-height: 1.6;
+}
+
+/* ===== GLOBAL LINKS ===== */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.25s ease;
+}
+
+a:hover {
+  color: #8b5e5e;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: #f2e9e3;
+  border-bottom: 1px solid #ded3cd;
+}
+
+.header-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0.7rem 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: #3a2f2f;
+}
+
+.navbar a {
+  margin: 0 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 1.5px;
+  background: #8b5e5e;
+  transition: width 0.25s ease;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* ===== MAIN WRAPPER ===== */
+.detail-main {
+  padding: 3rem 0 4rem;
+}
+
+.detail-wrap {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 2.2rem;
+  padding: 0 1.2rem;
+}
+
+/* ===== IMAGE SIDE ===== */
+.detail-left {
+  display: flex;
+  justify-content: center;
+}
+
+.book-image {
+  width: 100%;
+  max-width: 340px;
+  height: 480px;
+  background: #fbfaf8;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.book-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ===== RIGHT CONTENT ===== */
+.detail-right {
+  padding-top: 0.3rem;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.title-row h1 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #3a2f2f;
+  line-height: 1.35;
+}
+
+.book-author {
+  font-size: 0.9rem;
+  color: #6b6b6b;
+  margin-bottom: 1rem;
+}
+
+/* SAVE BUTTON */
+#saveBtn {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #fff;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#saveBtn i {
+  font-size: 24px;
+  color: #d26f8b;
+}
+
+/* ===== PRICES ===== */
+.prices {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+}
+
+.price-card {
+  background: #fbfaf8;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  min-width: 140px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.price-card .label {
+  font-size: 0.75rem;
+  color: #7a6a6a;
+  margin-bottom: 0.3rem;
+}
+
+.price-card .amount {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #8b5e5e;
+}
+
+.price-card.active {
+  border: 2px solid #8b5e5e;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  margin: 1.2rem 0;
+}
+
+.btn {
+  padding: 0.65rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #2b6a7a;
+  color: #fff;
+  border: none;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1.8px solid #8b5e5e;
+  color: #8b5e5e;
+}
+
+/* ===== META ===== */
+.meta h4 {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: #3a2f2f;
+}
+
+.meta-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.meta-table td {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.meta-table td:first-child {
+  width: 130px;
+  color: #777;
+  font-weight: 600;
+}
+
+/* ===== DESCRIPTION ===== */
+.description {
+  margin-top: 1rem;
+  background: #fbfaf8;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-size: 0.9rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #f2e9e3;
+  border-top: 1px solid #d8cdc7;
+  padding: 2.2rem 1rem 1rem;
+  margin-top: 3rem;
+  font-size: 0.88rem;
+  color: #5a4f4f;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-section {
+  flex: 1 1 220px;
+}
+
+/* FOOTER LOGO */
+.footer-logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #3a2f2f;
+}
+
+.footer-section h3 {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  color: #3a2f2f;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-section ul li a:hover {
+  color: #8b5e5e;
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 1.6rem;
+  border-top: 1px solid #d8cdc7;
+  padding-top: 0.9rem;
+  color: #8a7f7f;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .header-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .navbar a {
+    font-size: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.15rem;
+    margin: 0;
+  }
+
+  .navbar a i {
+    font-size: 1.1rem;
+  }
+
+
+  .detail-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .book-image {
+    max-width: 280px;
+    height: 400px;
+  }
+}
+
+@media (max-width: 520px) {
+
+  /* main wrapper tighter */
+  .detail-main {
+    padding: 2rem 0 3rem;
+  }
+
+  .detail-wrap {
+    gap: 1.4rem;
+  }
+
+  /* image smaller */
+  .book-image {
+    max-width: 210px;
+    height: 300px;
+    margin: 0 auto;
+  }
+
+  /* title smaller */
+  .title-row h1 {
+    font-size: 1.05rem;
+    line-height: 1.3;
+  }
+
+  .book-author {
+    font-size: 0.8rem;
+    margin-bottom: 0.8rem;
+  }
+
+  /* price boxes compact & left aligned */
+  .prices {
+    gap: 0.5rem;
+    justify-content: flex-start;
+  }
+
+  .price-card {
+    min-width: auto;
+    padding: 0.55rem 0.7rem;
+    text-align: left;
+    flex: 0 0 auto;
+  }
+
+  .price-card .label {
+    font-size: 0.7rem;
+  }
+
+  .price-card .amount {
+    font-size: 1.05rem;
+  }
+
+  /* buttons stacked but smaller */
+  .actions {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .btn {
+    font-size: 0.8rem;
+    padding: 0.55rem 0.9rem;
+  }
+
+  /* description compact */
+  .description {
+    font-size: 0.85rem;
+    padding: 0.8rem;
+  }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadNest: Contact Us</title>
+  <link rel="icon" type="image/png" href="/Frontend/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">ReadNest</div>
+
+      <nav class="navbar">
+        <a href="../Home Page/index.html"><i class="fa-solid fa-user"></i>Home</a>
+        <a href="../About-us/index.html"><i class="fa-solid fa-circle-info"></i> About</a>
+        <a href="../Account-Page/index.html"><i class="fa-solid fa-user"></i>Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN SECTION ===== -->
+  <section class="contact-section">
+    <h1>Contact ReadNest</h1>
+    <div class="contact-container">
+
+      <!-- Contact Form -->
+      <div class="contact-form">
+        <h2>Get in Touch</h2>
+        <p>We would love to hear from you. Fill out the form below:</p>
+
+        <!-- ⭐ Corrected Form (Added id="contactForm") -->
+        <form id="contactForm" action="#" method="post">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p><i class="fa-solid fa-envelope"></i> support@readnest.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 99267 39831</p>
+        <p><i class="fa-solid fa-location-dot"></i> 127, ReadNest, Book City, Indore, India</p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="footer-logo">ReadNest</h2>
+        <p>Where stories find their home.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../Home Page/index.html">Home</a></li>
+          <li><a href="../About-us/index.html">About</a></li>
+          <li><a href="../Contact-us/index.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Get in Touch</h3>
+        <p>Email: support@readnest.com</p>
+        <p>Phone: +91 99267 39831</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 ReadNest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Form Submit Script ===== -->
+  <script>
+    const form = document.getElementById("contactForm");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      alert("Thank you for contacting us! We will get back to you soon.");
+
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

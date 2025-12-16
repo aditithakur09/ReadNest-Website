@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title ReadNest></title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">ReadNest</div>
+
+      <nav class="navbar">
+        <a href="/Home Page/index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="/Account-Page/index.html"><i class="fa-solid fa-user"></i>Account</a>
+        <a href="../Bag/index.html"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
+        <a href="../Wishlist/index.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Page content -->
+  <main class="detail-main">
+    <div class="detail-wrap">
+
+      <!-- left: image -->
+      <div class="detail-left">
+        <div id="book-image" class="book-image">
+        </div>
+      </div>
+
+      <!-- right: info -->
+      <div class="detail-right">
+        <div class="title-row">
+          <h1 id="book-title">Book Title</h1>
+          <button id="saveBtn" class="save-btn" aria-label="Save book"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <p class="book-author" id="book-author">by Author</p>
+
+        <!-- Price cards -->
+        <div class="prices" id="prices">
+          <!-- JS injects .price-card blocks here for new / old -->
+        </div>
+
+        <!-- actions -->
+        <div class="actions">
+          <button id="buyNowBtn" class="btn primary">Buy Now</button>
+          <button id="addBagBtn" class="btn outline">Add to Bag</button>
+        </div>
+
+        <!-- metadata / description -->
+        <div class="meta">
+          <h4>Book Details</h4>
+          <table class="meta-table">
+            <tbody id="meta-body">
+              <!-- JS fills rows like ISBN, Category, Condition -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="description" id="book-desc"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="footer-logo">ReadNest</h2>
+        <p>Where stories find their home.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/Home Page/index.html">Home</a></li>
+          <li><a href="/About-us/index.html">About</a></li>
+          <li><a href="/Contact-us/index.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Get in Touch</h3>
+        <p>Email: support@readnest.com</p>
+        <p>Phone: +91 99267 39831</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 ReadNest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="book.js"></script>
+  <script type="module" src="detail.js"></script>
+</body>
+
+</html>

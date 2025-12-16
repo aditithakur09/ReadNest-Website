@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadNest: Sell your old or used book with us and earn money</title>
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">ReadNest</div>
+
+      <nav class="navbar">
+        <a href="../Home Page/index.html"><i class="fa-solid fa-user"></i>Home</a>
+        <a href="../About-us/index.html"><i class="fa-solid fa-circle-info"></i> About</a>
+        <a href="../Contact-us/index.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN SECTION ===== -->
+  <!-- ===== SELL OLD BOOKS MAIN SECTION ===== -->
+  <section class="sell-section">
+
+    <!-- HERO -->
+    <div class="sell-hero">
+      <h1>Sell Your Old Books</h1>
+      <p>Give your books a new home. Earn money instantly.</p>
+    </div>
+
+    <!-- FORM BOX -->
+    <div class="sell-box">
+      <h2>Book Details</h2>
+
+      <form id="sellBookForm" enctype="multipart/form-data">
+
+        <div class="input-group">
+          <label>Book Title</label>
+          <input type="text" id="title" placeholder="Enter book title">
+        </div>
+
+        <div class="input-group">
+          <label>Author</label>
+          <input type="text" id="author" placeholder="Enter author name">
+        </div>
+
+        <div class="input-group">
+          <label>Category</label>
+          <select id="category">
+            <option value="">Select category</option>
+            <option>History</option>
+            <option>Novels</option>
+            <option>Art & Culture</option>
+            <option>Religion & Philosophy</option>
+            <option>Health & Medicines</option>
+            <option>Education & References</option>
+            <option>Science & Technology</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Condition</label>
+          <select id="condition">
+            <option value="">Select condition</option>
+            <option>Okay</option>
+            <option>Good</option>
+            <option>Bad</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Original Price</label>
+          <input type="number" id="original_price" placeholder="₹ Enter original price">
+        </div>
+
+        <div class="input-group">
+          <label>Book Images (1–3)</label>
+          <input type="file" id="images" accept="image/*" multiple>
+        </div>
+
+        <button type="submit" class="sell-btn">Submit for Review</button>
+
+      </form>
+    </div>
+
+  </section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="footer-logo">ReadNest</h2>
+        <p>Where stories find their home.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../Home Page/index.html">Home</a></li>
+          <li><a href="../About-us/index.html">About</a></li>
+          <li><a href="../Contact-us/index.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Get in Touch</h3>
+        <p>Email: support@readnest.com</p>
+        <p>Phone: +91 99267 39831</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 ReadNest. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

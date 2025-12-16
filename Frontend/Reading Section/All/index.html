@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read upcoming as well as old  books of any type at ReadNest</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">ReadNest</div>
+
+            <div class="header-actions">
+                <div class="search-container">
+                    <input type="text" placeholder="Search books..." class="search-bar">
+                    <button class="search-button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <ul class="suggestions-list"></ul>
+                </div>
+            </div>
+
+            <nav class="navbar">
+                <a href="/Home Page/index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="/Account-Page/index.html"><i class="fa-solid fa-user"></i> Account</a>
+                <a href="../Saved/index.html"><i class="fa-solid fa-bookmark"></i> Saved</a>
+            </nav>
+
+        </div>
+
+        <div class="panel">
+            <a href="#" class="panel-link active">All</a>
+            <a href="../History/index.html" class="panel-link">History</a>
+            <a href="../Science/index.html" class="panel-link">Science & Technology</a>
+            <a href="../Art&Culture/index.html" class="panel-link">Art & Culture</a>
+            <a href="../Religion/index.html" class="panel-link">Religion & Philosophy</a>
+            <a href="../Health/index.html" class="panel-link">Health & Medicines</a>
+            <a href="../Education/index.html" class="panel-link">Education & References</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="books-release">
+            <div class="release">
+                <h1 class="section-title">New Releases</h1>
+                <div class="release-box">
+                    <div class="books-photo">
+                        <div id="photo1" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/mission%20of%20fear/"
+                                >Mission of fear by George Harmon Coxe</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo2" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/the%20olive%20branch/"
+                                >
+                                The olive branch, and other stories by A. L. O. E.</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo3" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/scepticism%20and%20animal%20faith/"
+                                >Scepticism and animal faith : Introduction to a system of philosophy by
+                                Santayana</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo4" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/sophie%20kennedy%27s%20experience/"
+                                >Sophie Kennedy's experience : or, The stepmother by Lucy Ellen
+                                Guernsey</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo5" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/the%20girl%20he%20loved/"
+                                >The girl he loved : or, Where love abides by Adelaide Stirling</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo6" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/the%20penny%20magazine/"
+                                >Monthly supplement of the penny magazine of the Society for the
+                                Diffusion of Useful Knowledge</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo7" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/muuttolintu/"
+                                >Muuttolintu : Vapausrunoja by Hilja Aaltonen</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo8" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/walks%20and%20talks%20of%20an%20american%20farmer%20in%20england/"
+                                >Walks and talks of an American farmer in England</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo9" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/a%20lent%20in%20earnest/"
+                                >A Lent in earnest : or, sober thoughts for solemn days by Lucy Ellen
+                                Guernsey</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo10" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/altneuland/"
+                                >Altneuland : Roman by Theodor Herzl</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo11" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/the%20claims%20of%20decorative%20art/"
+                                >The claims of decorative art by Walter Crane</a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="photo12" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://transcendent-mousse-518f3c.netlify.app/sven%20hankatuuli/"
+                                >Sven Hankatuuli by Bernt Lie</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="release">
+                <h1 class="section-title">Most Popular</h1>
+                <div class="release-box">
+                    <div class="books-photo">
+                        <div id="phot1" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/a%20room%20with%20a%20view/"
+                                >
+                                A Room with a View by E.M. Forster
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot2" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/alice%E2%80%99s%20adventures%20in%20wonderland/"
+                                >
+                                Alice’s Adventures in Wonderland by Lewis Carroll
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot3" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/crime%20and%20punishment/"
+                                >
+                                Crime and Punishment by Fyodor Dostoevsky
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot4" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/dracula/" >
+                                Dracula by Bram Stoker
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot5" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/frankenstein/" >
+                                Frankenstein by Mary Shelley
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot6" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/middlemarch/" >
+                                Middlemarch by George Eliot
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot7" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/moby-dick/" >
+                                Moby-Dick by Herman Melville
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot8" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/pride/" >
+                                Pride and Prejudice by Jane Austen
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot9" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/scarlet%20letter/" >
+                                The Scarlet Letter by Nathaniel Hawthorne
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot10" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/the%20blue%20castle/" >
+                                The Blue Castle by L.M. Montgomery
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot11" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/the%20strange%20case%20of%20dr.%20jekyll/"
+                                >
+                                The Strange Case of Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson
+                            </a></p>
+                    </div>
+
+                    <div class="books-photo">
+                        <div id="phot12" class="photo"></div>
+                        <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                        <p><a href="https://fabulous-douhua-02f05c.netlify.app/the%20tragedy%20of%20romeo%20and%20juliet/"
+                                >
+                                The Tragedy of Romeo and Juliet by William Shakespeare
+                            </a></p>
+                    </div>
+                </div>
+
+                <div class="release">
+                    <h1 class="section-title">Famous Collection</h1>
+                    <div class="release-box">
+                        <div class="books-photo">
+                            <div id="image1" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1N0YpU857n-chyRoemX2SQ78AVosOtg4w/view?usp=drive_link"
+                                    >Science-AAAS</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image2" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1sdpUb71TmGejZy0EpGWXpUNXu4oVU_J8/view?usp=drive_link"
+                                    >Science-Gordon Research Conferences</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image3" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1NoOMUGlNhn0kx1GXnFEiCuBWf-j84Z32/view?usp=drive_link"
+                                    >Computer World-The Newsweekly for the computer community</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image4" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1_1PLwVrruGM8e0ldjnSiWKx2w6hGvl4L/view?usp=drive_link"
+                                    >Electrical World</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image5" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1oqadqNW4PNLb885OXqTVVyO0Md081hoO/view?usp=drive_link"
+                                    >Railway Locomotives and cars</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image6" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1iHU3xFCK80bw5WI2Fzj-wL5W7q3BDv_G/view?usp=drive_link"
+                                    >Shiv Purana</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image7" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1K9hs6aYp1u4-4nxyPRwdjtCh_kVxTPwp/view?usp=drive_link"
+                                    >Mahabharat</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image8" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1d5ZG5_QpFsFSuV7txOgKRXm_ZO10PUqj/view?usp=drive_link"
+                                    >Yajurveda</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image9" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1IAwUnk6znVZVMgXtJqZOoBUL6IIKqjJb/view?usp=drive_link"
+                                    >Ramcharitmanas</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image10" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1MJbzUE5abK0BVsOjzRc0cht08moexxfc/view?usp=sharing"
+                                    >History of Indian Journalism </a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image11" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1FMZcV5LyfWxHFNYP_nSXVvqmCojXR6EC/view?usp=sharing"
+                                    >Indian Pilgrim Subhas Chandra Bose</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image12" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1_oZAZjYhjA3fXWg7nEoCemUzbXSgs28E/view?usp=sharing"
+                                    >Prithviraj Chauhan by Tejpal Sinh Dharma</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image13" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1FxkC_tchLXOuu33XI2pCNC7o5V1ib95t/view?usp=sharing"
+                                    >Sardar Patel</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image14" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1A6qSyWfPzZI9JtMAArLJ6w9pfNal8tmx/view?usp=sharing"
+                                    >Shiva Charitra</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image15" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Medicine: Prep Manual for Undergraduates, 7e</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image16" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Everyday Ayurveda: Simple Ayurvedic Daily Routine for Health,
+                                    Energy & Longevity | Practical Guide to Dinacharya, Natural Healing & Balanced
+                                    Living</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image17" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Comprehensive Textbook Of Community Health Nursing For Bsc.
+                                    Nursing Students</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image18" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >SOCIAL MEDICINE AND COMMUNITY HEALTH</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image19" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >A Practical Guide for the Postgraduate Course in Community
+                                    Medicine, Public Health and Health Management</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image20" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1b4cbBxIOju5-4UDvgmLsRODrD34HzMG-/view?usp=drive_link"
+                                    >Life-and-works-of-swami-sivananda-Biography-of-a-Modern-Sage-Devotees</a>
+                            </p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image21" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/16hQPQKNeGDz7xzX0lo3vU85jGcg6fScB/view?usp=drive_link"
+                                    >
+                                    Aitareya Upanishad Sankara Bhashya</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image22" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/18QuUL4AoQ8LWQvDZNcp1q7B-2g71LfIP/view?usp=drive_link"
+                                    >Anant Pai Amar Chitra Katha-Guru Nanak</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image23" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1yAAy546bHMjQAgooWulCVtZMh8F4jJLL/view?usp=drive_link"
+                                    >Bhagavad Gita</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image24" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1KncuLkKsVMzuEm5pWvIt8bOyXjgAZ0j1/view?usp=drive_link"
+                                    >Bhavishya Malika by Namo Sanatan</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image25" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1ysQw5mqLtnXkyOB7SQYbcTdJ_6bMqghl/view?usp=drive_link"
+                                    >Mahadev Sahasranama Stotra</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image26" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1SklGGTzDHOzKx867wqiq52pEi8nXKU30/view?usp=drive_link"
+                                    >Mahagatha</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image27" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1G0_AMIbO2Y4ThHRTpGj7OigPVoI95vcP/view?usp=drive_link"
+                                    >Rigveda by Dr Ganga Sahay Sharma</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image28" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Preparatory Manual of Preventive and Social Medicine 4th
+                                    Edition 2025-26</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image29" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >IAPSM'S TEXTBOOK ON NATIONAL HEALTH PROGRAMS AND POLICIESOF
+                                    INDIA IN A NUTSHELL</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image30" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >The Little Book of Energy Medicine</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image31" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >CURRENT AFFAIRS IN PUBLIC HEALTH MEDICINE-2024</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image32" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >The Superhuman Code: Decoding Health with Evolution, Common
+                                    Sense and Modern Science</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image33" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Textbook Of Community Health Nursing Ii For Bsc Nursing (Pb
+                                    2020)</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image34" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Medical Health Clinic a Social Care Guide</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image35" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1cXp8PEEkiMqGEY3alq4AqLf0gLFYjIax/view?usp=sharing"
+                                    >Rani of Jhansi</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image36" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1RMBxbI-TrI4OHsW743blVYNgHwbDqBhZ/view?usp=sharing"
+                                    >
+                                    Maharana Sanga The Hindupat</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image37" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/12jL8wI_UQyKknmj52oPj8zRgeBmwZG19/view?usp=sharing"
+                                    >Ahilya Mata</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image38" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1M3mJ8G0PVOq5xzPmVMHUC7OcuQAUkADj/view?usp=sharing"
+                                    >Biography of Bhagat Singh </a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image39" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1mawNp9kSa-8gXK3S9v395rX6_XlaUE2e/view?usp=sharing"
+                                    >Desh Bhakt Maharana Pratap Singh by Jagadish Singh</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image40" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1_0MZqDsdmwMGwL_YvG-zMzR6FkoducuB/view?usp=drive_link"
+                                    >Focus Science and Technology</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image41" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/11QQTibYK8V9Cz-o0Ra-9cSb5Q6gQB9H7/view?usp=drive_link"
+                                    >Cosmos Magazine</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image42" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/18eyu0mZcncNFSFl2wpYGg53J6RH6i-tB/view?usp=drive_link"
+                                    >Galaxy Science Friction</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image43" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/13ssV9q_NU190_5jRgdOvOG8oVzYCMyrq/view?usp=drive_link"
+                                    >Mecanica Popular</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image44" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/12kV9cXEqIqY8Zy_vd20nnREiYaTwRbjl/view?usp=drive_link"
+                                    >Popular Mechanics-Wonders of Polaroid Glass</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image45" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1sOWSuTrOmIaUclkQpPoYqDpEgucOZpv_/view?usp=drive_link"
+                                    >Radio Electronics-Cold Fusion</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image46" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1CR8XLPGFO0OcN9mfrdWfZ2mRUG2DBhzj/view?usp=sharing"
+                                    >Shivputra Sambhaji by Kamal Gokhale</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image47" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1KAVbxJNfDTEMFNIEdMqapBMjJi4ip-zv/view?usp=sharing"
+                                    >Swami Vivekanand</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image48" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1sfVmZsQk3iSkZMuAikRz9ZuQiSFpa4jf/view?usp=drive_link"
+                                    >Art of Ancient India-Buddist, Hindu, Jain</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image49" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1UiyQzRCkQsOQPsz-xTu9QUK3C41nybnh/view?usp=drive_link"
+                                    >Divine life of Swami Siwananda</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image50" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1GgLKAxVm7UWQ694mhbjipCbOQbj-Kd8S/view?usp=drive_link"
+                                    >Flowers Underfoot Indian Carpets of the Mughal Era</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image51" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1k6TYVQdQedVyWt_839PNAjw6I3RUCrxz/view?usp=drive_link"
+                                    >Himachal Granth-Sancha</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image52" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1a4eVrSAmEcxLQj03DGqU7T0wlajkTZzH/view?usp=drive_link"
+                                    >History of Medieval India</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image53" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >1001 Ultimate Brain Booster Activity book for 3 to 6 Years
+                                    Old Kids</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image54" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >Eynt Ace Math In One Big Fat Notebk </a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image55" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >The Practicing Mind</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image56" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >The Art of War</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image57" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" ></a>Life's Amazing Secrets (Hindi), Jeevan ke Adbhut
+                                Rahasya</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image58" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >The Interior Design Reference & Specification Book updated &
+                                    revised</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image59" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >JAVA THE COMPLETE REFERENCE, 13E</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image60" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="#" >PW CBSE Class 10 PYQs - Past 10 Years Solved Papers For
+                                    2025-2026 Exams </a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image61" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/15VryooPK2NTF1v_sb_FiQKisvMCTf-bo/view?usp=drive_link"
+                                    >Pangi Lok Sanskriti Evam Kalayen</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image62" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1VE-JjC_9L-UkGxqC0DWcHV4lIjLQjlJC/view?usp=sharing"
+                                    >The Vedic Age-The History and Culture of the Indian people</a></p>
+                        </div>
+
+                        <div class="books-photo">
+                            <div id="image63" class="photo"></div>
+                            <button class="save-btn"><i class="fa-regular fa-bookmark"></i></button>
+                            <p><a href="https://drive.google.com/file/d/1ArRHPFIALf80sGVmYQ7foZlcye8Z1bqg/view?usp=drive_link"
+                                    >Udaan-Bhiksu Jagdish Kashyap</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2 class="footer-logo">ReadNest</h2>
+                <p>Where stories find their home.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/Home Page/index.html">Home</a></li>
+                    <li><a href="/About-us/index.html">About</a></li>
+                    <li><a href="/Contact-us/index.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <p>Email: support@readnest.com</p>
+                <p>Phone: +91 99267 39831</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 ReadNest. All rights reserved.</p>
+        </div>
+    </footer>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
